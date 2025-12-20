@@ -45,10 +45,10 @@
 ---
 
 ### 📫 Connect With Me
-- 🔗 LinkedIn: *(add your link here)*  
+- 🔗 LinkedIn: *https://www.linkedin.com/in/jag-jeevan-ricky/*  
 - 📧 Email: *jagjeevanricky2001@gmail.com*  
-- 🌐 Portfolio: *(add your website link here)*  
-- 📸 Instagram: *(optional, your call)*  
+- 🌐 Portfolio: *https://g-1portfolio.vercel.app*  
+- 📸 Instagram: *https://www.instagram.com/5_g.one_5/*  
 
 ---
 
