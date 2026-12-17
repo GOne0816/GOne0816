@@ -1,71 +1,52 @@
-## Hi there 👋 I'm Jag Jeevan Ricky (aka GOne0816)
+<img src="assets/intro.svg" width="100%" alt="Jag Jeevan Ricky, aka GOne0816 · Gym + Code">
 
-🎓 MCA Student at Oriental Institute of Science And Technology  
-💻 Aspiring Full Stack Developer  
-🏋️ Gym + Code | Sarcastic by nature, serious about tech  
+## Hey there 👋 I'm Jag Jeevan!
 
----
+🎓 MCA student at **Oriental Institute of Science and Technology**  
+💻 Aspiring full-stack developer building for the web and Android  
+🏋️ Gym + Code · Sarcastic by nature, serious about tech
 
-### 🚀 About Me
-- 🌱 Currently grinding **DSA** and sharpening problem-solving skills  
-- 🔭 Building projects to level up my **Full Stack** game  
-- 👯 Open to collaborating on web projects and cool ideas  
-- 🤔 Looking for help with **advanced DSA & system thinking**  
-- 💬 Ask me about **Web Dev, React, or why leg day is important**  
-- ⚡ Fun fact: I lift weights so bugs don’t feel heavy 😤  
+I like building things I’ll actually use. When I catch myself doing the same thing over and over, I start wondering, **“Could I make this easier?”**
 
----
+## 🧠 How I build
 
-### 🛠️ Tech Stack
-**Languages:**  
-`C` `C++` `JavaScript` `TypeScript`
+I start with the smallest version I can try out. Then I use it on my own devices and pay attention to what feels awkward. Sometimes the best improvement is one less tap.
 
-**Frontend:**  
-`React` `TailwindCSS`
+### 🤖 Where AI fits in
 
-**Backend & Database:**  
-`SQL` `MongoDB`
+I use AI to prototype faster and get better at debugging. When it suggests a fix, I ask why it works, compare alternatives, and test the result myself. That way, I’m quicker to spot the same pattern next time.
 
-**Tools:**  
-`Git` `GitHub`
+## 🛠️ My tech stack
 
----
+**Languages**
 
-### 📌 Projects
-- 🎨 **Portfolio Website** – Personal portfolio showcasing skills & projects  
-- 🎵 **Music Player** – Clean UI music player with core JS logic  
-- 🌦️ **Weather App** – Real-time weather data with API integration  
+<p><img src="assets/c.svg" alt="C" height="36"> <img src="assets/cpp.svg" alt="C++" height="36"> <img src="assets/javascript.svg" alt="JavaScript" height="36"> <img src="assets/typescript.svg" alt="TypeScript" height="36"> <img src="assets/java.svg" alt="Java" height="36"> <img src="assets/dart.svg" alt="Dart" height="36"></p>
 
----
+**Web & databases**
 
-### 🤝 Collaboration
-- ✅ Open to collaborate on **Web Dev projects**
-- 💡 Interested in **project ideas, startups, and learning together**
+<p><img src="assets/react.svg" alt="React" height="36"> <img src="assets/tailwindcss.svg" alt="Tailwind CSS" height="36"> <img src="assets/sql.svg" alt="SQL" height="36"> <img src="assets/mongodb.svg" alt="MongoDB" height="36"></p>
 
----
+**Android & tools**
 
-### 📫 Connect With Me
-- 🔗 LinkedIn: *https://www.linkedin.com/in/jag-jeevan-ricky/*  
-- 📧 Email: *jagjeevanricky2001@gmail.com*  
-- 🌐 Portfolio: *https://g-1portfolio.vercel.app*  
-- 📸 Instagram: *https://www.instagram.com/5_g.one_5/*  
+<p><img src="assets/camerax.svg" alt="CameraX" height="36"> <img src="assets/mediapipe.svg" alt="MediaPipe" height="36"> <img src="assets/git.svg" alt="Git" height="36"> <img src="assets/github.svg" alt="GitHub" height="36"></p>
+
+## 🌱 Currently learning
+
+- **Data structures & algorithms** — Practicing how to explain why a solution works and what it costs in time and memory.
+- **System design** — Learning how APIs, databases, and client apps fit together as more people start using a product.
+
+## 📊 GitHub stats
+
+<a href="https://github.com/GOne0816?tab=repositories"><img src="assets/stats.svg" width="100%" alt="Public GitHub repositories by primary language, refreshed daily"></a>
+
+## 🤝 Let’s build something
+
+I’m open to collaborating on web projects. If you have an idea, tell me who it’s for and what’s frustrating them. That’s my favorite place to start.
+
+### 📫 Connect with me
+
+[🌐 Portfolio](https://g-1portfolio.vercel.app) · [💼 LinkedIn](https://www.linkedin.com/in/jag-jeevan-ricky/) · [📧 Email](mailto:jagjeevanricky2001@gmail.com) · [📸 Instagram](https://www.instagram.com/5_g.one_5/)
 
 ---
 
-⭐ If you like my work, consider starring my repositories!
-
-
-<!--
-**GOne0816/GOne0816** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 🏋️ **Fun fact** — I lift weights so bugs don’t feel heavy. 😤

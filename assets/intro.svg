@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="246" viewBox="0 0 960 246">
+<defs><linearGradient id="bg"><stop stop-color="#15132e"/><stop offset="1" stop-color="#352165"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ba9eff" opacity=".09" fill="none"/></pattern></defs>
+<rect width="960" height="246" rx="20" fill="url(#bg)"/><rect width="960" height="246" rx="20" fill="url(#grid)"/>
+<g font-family="monospace" font-weight="bold"><text x="48" y="62" fill="#76f3cf" font-size="21">&gt; hello_world()</text>
+<text x="45" y="132" font-family="Arial,sans-serif" letter-spacing="-2" font-size="58" fill="white">Jag Jeevan Ricky</text>
+<text x="48" y="189" fill="#dac6ff" font-size="23">@GOne0816 <tspan fill="#a586ec"> / </tspan> Gym + Code</text></g>
+<ellipse cx="751" cy="203" rx="171" ry="10" fill="#0f1027"/>
+<g stroke="#0e0d21" stroke-width="6" stroke-linejoin="round"><rect x="641" y="46" width="205" height="139" rx="10" fill="#af90ff"/><rect x="653" y="58" width="181" height="111" rx="4" fill="#111127"/><path d="M618 180h253l-9 18H628Z" fill="#dfd1ff"/></g>
+<path d="M713 93l-24 20 24 20m60-40 24 20-24 20m-22-47-17 55" stroke="#75f7cf" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<g transform="translate(838 177) rotate(-14)" stroke="#101026" stroke-width="5" fill="#73eacc"><rect x="-68" y="-7" width="136" height="14" rx="4" fill="#e4dcff"/><g transform="scale(-1 1)"><rect x="33" y="-32" width="18" height="64" rx="5"/><rect x="51" y="-22" width="14" height="44" rx="4" fill="#3fbbac"/></g><g transform="scale(1 1)"><rect x="33" y="-32" width="18" height="64" rx="5"/><rect x="51" y="-22" width="14" height="44" rx="4" fill="#3fbbac"/></g></g>
+<path transform="translate(592 65) scale(0.65)" fill="#b69aff" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(890 85) scale(1.1)" fill="#ffce75" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(603 148) scale(0.65)" fill="#b69aff" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(796 24) scale(1.1)" fill="#ffce75" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/><path transform="translate(918 124) scale(0.65)" fill="#b69aff" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/></svg>
