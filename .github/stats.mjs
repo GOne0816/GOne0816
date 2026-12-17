@@ -5,7 +5,7 @@ async function publicRepos() {
   const repos = [];
   for (let page = 1; ; page++) {
     const response = await fetch('https://api.github.com/users/GOne0816/repos?type=owner&sort=full_name&per_page=100&page=' + page, {
-      headers: {'User-Agent':'GOne0816-profile'},
+      headers: {'User-Agent':'GOne0816-profile', ...(process.env.PROFILE_TOKEN ? {Authorization:'Bearer '+process.env.PROFILE_TOKEN} : {})},
       signal: AbortSignal.timeout(30000)
     });
     if (!response.ok) throw Error('GitHub HTTP ' + response.status);

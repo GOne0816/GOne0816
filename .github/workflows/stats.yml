@@ -14,6 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Count public repositories and update the chart
+        env:
+          PROFILE_TOKEN: ${{ github.token }}
         run: node .github/stats.mjs
       - name: Publish chart if changed
         run: |
