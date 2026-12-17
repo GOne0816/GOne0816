@@ -1,6 +1,6 @@
 <img src="assets/intro.svg" width="100%" alt="Jag Jeevan Ricky, aka GOne0816 · Gym + Code">
 
-## Hey there 👋 I'm Jag Jeevan!
+## Hey there 👋 I'm Jag Jeevan! (aka @GOne)
 
 🎓 MCA student at **Oriental Institute of Science and Technology**  
 💻 Aspiring full-stack developer building for the web and Android  
