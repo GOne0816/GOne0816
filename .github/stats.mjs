@@ -29,7 +29,7 @@ export function chart(repos) {
     const tail = groups.splice(4);
     groups.push(['Other',tail.reduce((sum,[,n])=>sum+n,0)]);
   }
-  const colors = ['#ffe087','#72ccff','#ff966d','#c9a3ff','#9595b3'];
+  const colors = ['#FF998A','#99D6D7','#FFD0A4','#93BDE5','#8C9BAA'];
   const date = new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
   const labels = groups.map(([name,n])=> (name.length>13 ? name.slice(0,12)+'…' : name)+'  '+n);
   const widths = labels.map(label=>label.length*9+36);
@@ -46,11 +46,12 @@ export function chart(repos) {
   }).join('\n');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="920" height="156" viewBox="0 0 920 156">
 <title>${total} public repositories · ${escape(labels.join(', '))}</title>
-<rect width="920" height="156" rx="16" fill="#19172f"/>
-<g font-family="Arial,sans-serif" fill="#f5f1ff">
-<text x="30" y="72" font-size="48" font-weight="bold" fill="#76f3cf">${total}</text><text x="30" y="108" font-size="18">Public repos</text>
-<path d="M186 28V128" stroke="#484364"/>
-<text x="218" y="40" font-weight="bold" font-size="19">Primary language by repository</text><text x="888" text-anchor="end" y="40" fill="#c6bfdf" font-size="16">${date}</text>
+<defs><linearGradient id="bg"><stop stop-color="#141C25"/><stop offset=".6" stop-color="#202333"/><stop offset="1" stop-color="#38242F"/></linearGradient></defs>
+<rect x=".5" y=".5" width="919" height="155" rx="16" fill="url(#bg)" stroke="#344653"/>
+<g font-family="Arial,sans-serif" fill="#EFF4F6">
+<text x="30" y="72" font-size="48" font-weight="bold" fill="#99D6D7">${total}</text><text x="30" y="108" font-size="18">Public repos</text>
+<path d="M186 28V128" stroke="#45505D"/>
+<text x="218" y="40" font-weight="bold" font-size="19">Primary language by repository</text><text x="888" text-anchor="end" y="40" fill="#C5CED9" font-size="16">${date}</text>
 ${marks}
 </g></svg>\n`;
 }
