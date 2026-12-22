@@ -8,6 +8,16 @@
 
 I like building things I’ll actually use. When I catch myself doing the same thing over and over, I start wondering, **“Could I make this easier?”**
 
+## 🧮 [inline_math_engine](https://github.com/GOne0816/inline_math_engine)
+
+[![pub.dev version](https://img.shields.io/pub/v/inline_math_engine?label=pub.dev&color=0175C2)](https://pub.dev/packages/inline_math_engine) [![pub points](https://img.shields.io/pub/points/inline_math_engine?label=pub%20points&color=198754)](https://pub.dev/packages/inline_math_engine/score)
+
+I wanted to add up prices while writing a shopping list in [Scribefold](https://github.com/GOne0816/scribefold). Now I can type `Protein 3150+1699=` and get `Protein 3150+1699 = 4849` right in the note.
+
+I pulled the calculator out into a pure Dart package with no runtime dependencies. It handles percentages, Indian and Western number formats, and common date and ID patterns.
+
+**[Try the interactive web demo](https://gone0816.github.io/inline_math_engine/)** · [Get it on pub.dev](https://pub.dev/packages/inline_math_engine) · [View source](https://github.com/GOne0816/inline_math_engine)
+
 ## 🧠 How I build
 
 I start with the smallest version I can try out. Then I use it on my own devices and pay attention to what feels awkward. Sometimes the best improvement is one less tap.
